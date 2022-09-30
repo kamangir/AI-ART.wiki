@@ -1,3 +1,3 @@
 [[articles]]
 
-[[blue stability]]
+[[stable diffusion]]
