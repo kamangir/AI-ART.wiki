@@ -1,1 +1,1 @@
-Welcome to the AI-ART wiki!
+Welcome to the ai art 🎨 wiki!
