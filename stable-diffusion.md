@@ -1,5 +1,6 @@
 - https://github.com/marqo-ai/marqo/blob/mainline/examples/StableDiffusion/hot-dog-100k.md
 - https://dreamfusion3d.github.io/
+- https://jalammar.github.io/illustrated-stable-diffusion/
 
 ---
 
