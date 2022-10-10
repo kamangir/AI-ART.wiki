@@ -1,11 +1,13 @@
+- repo: https://github.com/Stability-AI/stability-sdk
+- fork: https://github.com/kamangir/blue-stability
+
+# To Do
+
 - https://github.com/marqo-ai/marqo/blob/mainline/examples/StableDiffusion/hot-dog-100k.md
 - https://dreamfusion3d.github.io/
 - https://jalammar.github.io/illustrated-stable-diffusion/
 
----
-
-- repo: https://github.com/Stability-AI/stability-sdk
-- fork: https://github.com/kamangir/blue-stability
+# Examples
 
 | ![0000000000](https://user-images.githubusercontent.com/1007567/193172490-eb0eb2fa-b108-4028-81f5-fdc852322089.png) | ![0000000001](https://user-images.githubusercontent.com/1007567/193172495-3c91a765-8cae-426d-9795-e26e41185dd5.png) |![0000000002](https://user-images.githubusercontent.com/1007567/193172497-137babd5-42b0-4a9d-ab29-d4a9639c1e0e.png) |
 |---|---|---|
