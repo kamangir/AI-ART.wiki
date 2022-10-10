@@ -4,3 +4,4 @@
 - https://link.medium.com/Yj2wBRImLtb
 - https://www.engadget.com/dall-e-ai-image-generator-beta-no-waitlist-173746483.html?src=rss
 - https://go.theregister.com/feed/www.theregister.com/2022/09/29/openai_ai_imaging_open/
+- https://github.com/yael-vinker/CLIPasso
